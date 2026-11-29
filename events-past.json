@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-22T18:10:16.873699-05:00",
-  "count": 50,
+  "updated_at": "2026-11-29T18:39:27.974637-05:00",
+  "count": 51,
   "events": [
     {
       "uid": "zNzLp290WKRSyUhpwGfI",
@@ -1297,6 +1297,27 @@
       "address": "Boston, MA",
       "year": "2026",
       "poster": "posters/dewW2oqtzVSTzNxUkOV4.jpg"
+    },
+    {
+      "uid": "glsMhcGCWNton1GhrKrb",
+      "title": "Battery Wharf = Amalfi Coast",
+      "start": "2026-11-29T11:00:00-05:00",
+      "end": null,
+      "date_display": "Sunday, November 29",
+      "time_display": "11:00 am",
+      "location": "Pleasure Bay Beach, 2010 William J Day Blvd, Boston, MA",
+      "location_hidden": false,
+      "location_url": null,
+      "description": "Ciao bella!! We're going to Cafe Amalfi! You'll think you've been transported to the coast of Italy as you cruise along Boston's waterfront.",
+      "rsvp_url": "https://partiful.com/e/glsMhcGCWNton1GhrKrb",
+      "image": "https://partiful.imgix.net/external/user/Hs47uq5mucZyXLBJZCda/InI7VBnHPWot3xXbpZOEY",
+      "routes": [],
+      "hosted_by_group": true,
+      "grace_until": "2026-11-29T12:00:00-05:00",
+      "place_name": "Pleasure Bay Beach",
+      "address": "2010 William J Day Blvd, Boston, MA",
+      "year": "2026",
+      "poster": "posters/glsMhcGCWNton1GhrKrb.jpg"
     }
   ]
 }
