@@ -1,12 +1,12 @@
 {
   "feed": {
-    "upcoming": 0,
+    "upcoming": 5,
     "past": 41,
     "excluded": 0,
     "unhosted": 0
   },
   "upcoming": {
-    "with_image": 0,
+    "with_image": 5,
     "with_route": 0,
     "routes": 0,
     "routes_measured": 0,
@@ -21,8 +21,8 @@
     "unplaced": 1
   },
   "posters": {
-    "mirrored": 31,
-    "mirrorable": 32
+    "mirrored": 32,
+    "mirrorable": 33
   },
   "maps": {
     "rides_with_a_route_and_no_map": 0,
