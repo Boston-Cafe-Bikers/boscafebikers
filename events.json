@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:35:05.902943-05:00",
+  "updated_at": "2026-12-05T10:08:44.299107-05:00",
   "count": 5,
   "events": [
     {
@@ -95,9 +95,9 @@
       "location_url": null,
       "description": "Take Comm Ave for the holidays as we make our way from BU to Phin Coffee in the Financial District.",
       "rsvp_url": "https://partiful.com/e/iiuJIEw1XUVI07vmdCbZ",
-      "image": null,
-      "routes": null,
-      "hosted_by_group": null,
+      "image": "https://assets.partiful.com/posters/coffee-chat",
+      "routes": [],
+      "hosted_by_group": true,
       "grace_until": "2026-12-20T11:00:00-05:00",
       "place_name": null,
       "address": null,
