@@ -1,19 +1,19 @@
 {
   "feed": {
-    "upcoming": 4,
-    "past": 42,
+    "upcoming": 3,
+    "past": 43,
     "excluded": 0,
     "unhosted": 1
   },
   "upcoming": {
-    "with_image": 4,
+    "with_image": 3,
     "with_route": 0,
     "routes": 0,
     "routes_measured": 0,
     "host_unknown": 0
   },
   "archive": {
-    "rides": 52,
+    "rides": 53,
     "never_checked": 0
   },
   "cafes": {

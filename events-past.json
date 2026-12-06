@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T18:46:57.927021-05:00",
-  "count": 52,
+  "updated_at": "2026-12-06T18:52:26.236378-05:00",
+  "count": 53,
   "events": [
     {
       "uid": "zNzLp290WKRSyUhpwGfI",
@@ -1338,6 +1338,27 @@
       "place_name": null,
       "address": null,
       "year": "2026"
+    },
+    {
+      "uid": "XnedQSuaQ9O5QUB8sOAn",
+      "title": "Magic of Jadu",
+      "start": "2026-12-06T10:00:00-05:00",
+      "end": null,
+      "date_display": "Sunday, December 6",
+      "time_display": "10:00 am",
+      "location": null,
+      "location_hidden": false,
+      "location_url": null,
+      "description": "Join us for some magic in JP as we make our way south from TimeOut Market.",
+      "rsvp_url": "https://partiful.com/e/XnedQSuaQ9O5QUB8sOAn",
+      "image": "https://partiful.imgix.net/external/user/Hs47uq5mucZyXLBJZCda/oqIt-3Mu8gD7p58xBtR3K",
+      "routes": [],
+      "hosted_by_group": true,
+      "grace_until": "2026-12-06T11:00:00-05:00",
+      "place_name": null,
+      "address": null,
+      "year": "2026",
+      "poster": "posters/XnedQSuaQ9O5QUB8sOAn.jpg"
     }
   ]
 }
