@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T22:50:43.893255-05:00",
-  "count": 54,
+  "updated_at": "2026-12-19T11:28:12.547475-05:00",
+  "count": 55,
   "events": [
     {
       "uid": "zNzLp290WKRSyUhpwGfI",
@@ -1380,6 +1380,26 @@
       "address": null,
       "year": "2026",
       "poster": "posters/jvbtERASj4BnFrVC6u7b.jpg"
+    },
+    {
+      "uid": "SG7eWCqT6ePJt0ErFKTW",
+      "title": "Bag-a-le",
+      "start": "2026-12-19T10:00:00-05:00",
+      "end": null,
+      "date_display": "Saturday, December 19",
+      "time_display": "10:00 am",
+      "location": null,
+      "location_hidden": false,
+      "location_url": null,
+      "description": "A new bagel location and a new neighborway??  Join us from Assembly to Kupel's new location in Somerville on Elm St, right next to Somerville's new neighborway on Mossland, passing through some other new infrastructure along the way.",
+      "rsvp_url": "https://partiful.com/e/SG7eWCqT6ePJt0ErFKTW",
+      "image": "https://media4.giphy.com/media/3o6EhPLCD5wlOu6A7e/giphy.gif?cid=c00e53c6pv78eh6qbxdmyr6nb7mhx3wo1oko56y4jqubxzrv&ep=v1_gifs_search&rid=giphy.gif&ct=g",
+      "routes": [],
+      "hosted_by_group": true,
+      "grace_until": "2026-12-19T11:00:00-05:00",
+      "place_name": null,
+      "address": null,
+      "year": "2026"
     }
   ]
 }
