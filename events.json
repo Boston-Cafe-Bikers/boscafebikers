@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:30:18.842074-05:00",
+  "updated_at": "2026-12-22T13:42:07.133174-05:00",
   "count": 6,
   "events": [
     {
@@ -89,10 +89,10 @@
     {
       "uid": "tWmDccg1hxXWq2HwX0tA",
       "title": "Back in Brighton!",
-      "start": "2027-01-24T23:00:00-05:00",
+      "start": "2027-01-24T11:00:00-05:00",
       "end": null,
       "date_display": "Sunday, January 24",
-      "time_display": "11:00 pm",
+      "time_display": "11:00 am",
       "location": null,
       "location_hidden": false,
       "location_url": null,
@@ -101,7 +101,7 @@
       "image": "https://partiful.imgix.net/external/user/Hs47uq5mucZyXLBJZCda/b9qaJyjFmllwygKum4srX",
       "routes": [],
       "hosted_by_group": true,
-      "grace_until": "2027-01-25T00:00:00-05:00",
+      "grace_until": "2027-01-24T12:00:00-05:00",
       "place_name": null,
       "address": null,
       "year": "2027",
@@ -110,10 +110,10 @@
     {
       "uid": "VmnmYX8iS6KF1S3fy17M",
       "title": "Sweeter than Sugar (Bowl)",
-      "start": "2027-01-31T22:00:00-05:00",
+      "start": "2027-01-31T10:00:00-05:00",
       "end": null,
       "date_display": "Sunday, January 31",
-      "time_display": "10:00 pm",
+      "time_display": "10:00 am",
       "location": null,
       "location_hidden": false,
       "location_url": null,
@@ -122,7 +122,7 @@
       "image": "https://media0.giphy.com/media/U3rhT4pr0DkVW/giphy.gif?cid=c00e53c6b01f0kekqo5fejukyecunui3xlnrwxjb4nlg8hdv&ep=v1_gifs_search&rid=giphy.gif&ct=g",
       "routes": [],
       "hosted_by_group": true,
-      "grace_until": "2027-01-31T23:00:00-05:00",
+      "grace_until": "2027-01-31T11:00:00-05:00",
       "place_name": null,
       "address": null,
       "year": "2027"
