@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:zNzLp290WKRSyUhpwGfI
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260215T110000
 SUMMARY:Lovestruck on bike
 LOCATION:Lovestruck Books & Cafe\, 44 Brattle St\, Cambridge\, MA 02138
@@ -43,7 +43,7 @@ URL:https://partiful.com/e/zNzLp290WKRSyUhpwGfI
 END:VEVENT
 BEGIN:VEVENT
 UID:rflqRP1d9jU86Pha75PR
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260308T110000
 SUMMARY:Spring Manifestation City Ride
 LOCATION:Asaro Bakery & Cafe\, 1629 Cambridge St\, Cambridge\, MA 02138
@@ -56,7 +56,7 @@ URL:https://partiful.com/e/rflqRP1d9jU86Pha75PR
 END:VEVENT
 BEGIN:VEVENT
 UID:1GLYc8zTyo0GSCMkER5k
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260404T093000
 SUMMARY:Free Bike Wash & Ride
 LOCATION:Amba Cafe\, 59 First St\, Cambridge\, MA 02141
@@ -72,7 +72,7 @@ URL:https://partiful.com/e/1GLYc8zTyo0GSCMkER5k
 END:VEVENT
 BEGIN:VEVENT
 UID:vdoypNkcu59YUYRhPnPB
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260418T110000
 SUMMARY:— Càphê Collective — New Cafe Ride
 LOCATION:Càphê Collective\, 541 Massachusetts Ave\, Cambridge\, MA 02139
@@ -85,7 +85,7 @@ URL:https://partiful.com/e/vdoypNkcu59YUYRhPnPB
 END:VEVENT
 BEGIN:VEVENT
 UID:LOUbCIwmaCIoFwgW9hmy
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260502T110000
 DTEND;TZID=America/New_York:20260502T170000
 SUMMARY:Jimmy’s Café: Spring 2026
@@ -110,7 +110,7 @@ URL:https://partiful.com/e/LOUbCIwmaCIoFwgW9hmy
 END:VEVENT
 BEGIN:VEVENT
 UID:QzhYTz9dn7KeTOWRLjyc
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260502T110000
 SUMMARY:Jimmy’s Cafe Pop-up Ride
 LOCATION:Jimmy's Cafe\, 65 Concord Ave\, Somerville\, MA 02143
@@ -126,7 +126,7 @@ URL:https://partiful.com/e/QzhYTz9dn7KeTOWRLjyc
 END:VEVENT
 BEGIN:VEVENT
 UID:PPlSB0Pofzf6aDLL1sFG
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260502T150000
 SUMMARY:Bike Month Kickoff
 LOCATION:Roundhead Brewing\, 1 Westinghouse Plaza\, Boston\, MA 02136
@@ -140,7 +140,7 @@ URL:https://partiful.com/e/PPlSB0Pofzf6aDLL1sFG
 END:VEVENT
 BEGIN:VEVENT
 UID:niFxL83hYumsS2Zuy4AE
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260507T070000
 SUMMARY:Boston Bike to Work Day
 LOCATION:Government Center Plaza\, 1 City Hall Ave\, Ste 500\, Boston\, MA
@@ -152,7 +152,7 @@ URL:https://partiful.com/e/niFxL83hYumsS2Zuy4AE
 END:VEVENT
 BEGIN:VEVENT
 UID:pDn8muQeRscUHGSvoTze
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260510T110000
 SUMMARY:Mother’s Day Family Ride
 LOCATION:Lizzy’s Ice Cream\, 29 Church St\, Cambridge\, MA
@@ -167,7 +167,7 @@ URL:https://partiful.com/e/pDn8muQeRscUHGSvoTze
 END:VEVENT
 BEGIN:VEVENT
 UID:UZLDj2opk9JdRPnmlJNk
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260515T173000
 SUMMARY:Happy Hour Brewery Ride
 LOCATION:Aeronaut Brewery\, 14 Tyler St\, Somerville\, MA
@@ -177,46 +177,47 @@ DESCRIPTION:5 PM MEANS YOURE FREEEE\n\nNational Bike to Work Day is May 15\
  e\, make friends and enjoy the weather. We’re hosting rides at 5:30 PM f
  rom 2 LOCATIONS:  Post Office Square for the downtown folks\, and Kendall 
  Square for the biotech folks.\n\nSee you out there 🫡\n\nRSVP: https://p
- artiful.com/e/UZLDj2opk9JdRPnmlJNk
-URL:https://partiful.com/e/UZLDj2opk9JdRPnmlJNk
+ artiful.com/e/UZLDj2opk9JdRPnmlJNk?source=ical
+URL:https://partiful.com/e/UZLDj2opk9JdRPnmlJNk?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:pEWGKBfnPbwufmj35mq6
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260516T100000
 SUMMARY:Boston Flower Ride
 LOCATION:James P. Kelleher Rose Garden\, 73 Park Dr\, Boston\, MA 02215
 DESCRIPTION:Celebrate the spring time with a ride starting at the public ga
  rdens (Beacon and Charles St) and going to the rose garden in Fenway.\n\nR
- SVP: https://partiful.com/e/pEWGKBfnPbwufmj35mq6
-URL:https://partiful.com/e/pEWGKBfnPbwufmj35mq6
+ SVP: https://partiful.com/e/pEWGKBfnPbwufmj35mq6?source=ical
+URL:https://partiful.com/e/pEWGKBfnPbwufmj35mq6?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:U6SUvqa3uB2ZVOMbN5mj
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260525T143000
 SUMMARY:Picnic Ride
 LOCATION:Castle Island\, 2010 William J. Day Blvd\, Boston\, MA 02127
 DESCRIPTION:Make the most of Memorial Day and join us on a ride to Castle I
  sland\, the perfect place to spread out for a picnic! We'll start from Par
  k and Tremont St in the Common and wind our way over on Summer St.\n\nRSVP
- : https://partiful.com/e/U6SUvqa3uB2ZVOMbN5mj
-URL:https://partiful.com/e/U6SUvqa3uB2ZVOMbN5mj
+ : https://partiful.com/e/U6SUvqa3uB2ZVOMbN5mj?source=ical
+URL:https://partiful.com/e/U6SUvqa3uB2ZVOMbN5mj?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:Y0Xc1LxQRjGuNmSt9PEp
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260531T110000
 SUMMARY:Mystic Crossing to Bikenny Cafe
 LOCATION:Bikeeny Caffe\, 62 Summer St\, Malden\, MA 02148
 DESCRIPTION:Join up with the Everett Transportation Advisory Committee to h
  ighlight how you too can cross the Mystic by bike! Heading to Bikenny Cafe
-  in Malden!!\n\nRSVP: https://partiful.com/e/Y0Xc1LxQRjGuNmSt9PEp
-URL:https://partiful.com/e/Y0Xc1LxQRjGuNmSt9PEp
+  in Malden!!\n\nRSVP: https://partiful.com/e/Y0Xc1LxQRjGuNmSt9PEp?source=i
+ cal
+URL:https://partiful.com/e/Y0Xc1LxQRjGuNmSt9PEp?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:fnOIDVrUulU2l5UhZl5G
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260604T174500
 SUMMARY:Ride to SCOOPER BOWL
 LOCATION:88 Seaport Blvd\, Boston\, MA
@@ -230,99 +231,100 @@ URL:https://partiful.com/e/fnOIDVrUulU2l5UhZl5G
 END:VEVENT
 BEGIN:VEVENT
 UID:T38qNQGs9HtiGGtQwqoE
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260606T100000
 SUMMARY:Let’s Go Bike Today Queers
 LOCATION:Copley Square\, 560 Boylston St\, Boston\, MA 02116
 DESCRIPTION:ATTENTION QUEERS OF SOMERVILLE AND CAMBRIDGE. WE’RE RIDING TO
   THE PRIDE PARADE. I KNOW MOST IF YALL BIKE CUZ ITS GAY ASF so get ur ass 
  up\, bring ur ally friends\, and come with us to the parade.\n\nRSVP: http
- s://partiful.com/e/T38qNQGs9HtiGGtQwqoE
-URL:https://partiful.com/e/T38qNQGs9HtiGGtQwqoE
+ s://partiful.com/e/T38qNQGs9HtiGGtQwqoE?source=ical
+URL:https://partiful.com/e/T38qNQGs9HtiGGtQwqoE?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:uzyx1AykpMLNEilFIPWx
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260607T110000
 SUMMARY:Daydrink with gay people
 LOCATION:Portico Brewing\, 101 South St\, Somerville\, MA 02143
 DESCRIPTION:Seems pretty self-explanatory\n\nWe’re hosting a social with 
  Cambridge Bike Safety at Portico Brewery during Pride Month. So if you wan
  na hang with some gay people over drinks\, you’re gonna have to bike for
-  it 😎\n\nRSVP: https://partiful.com/e/uzyx1AykpMLNEilFIPWx
-URL:https://partiful.com/e/uzyx1AykpMLNEilFIPWx
+  it 😎\n\nRSVP: https://partiful.com/e/uzyx1AykpMLNEilFIPWx?source=ical
+URL:https://partiful.com/e/uzyx1AykpMLNEilFIPWx?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:S5slcE16gPWml5dZZwTK
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260613T110000
 SUMMARY:Cycle to Croissants
 LOCATION:Michette\, 164 Broadway\, Somerville\, MA 02145
 DESCRIPTION:Starting in Fenway (Ipswich & Bolyston)\, let's ride up to get 
  some sweet sweet baked goods in east Somerville.\n\nRSVP: https://partiful
- .com/e/S5slcE16gPWml5dZZwTK
-URL:https://partiful.com/e/S5slcE16gPWml5dZZwTK
+ .com/e/S5slcE16gPWml5dZZwTK?source=ical
+URL:https://partiful.com/e/S5slcE16gPWml5dZZwTK?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:WX2ptgXyA7IVWtsroVa8
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260614T100000
 SUMMARY:Watertown - Cambridge Greenway
 LOCATION:Tilde\, 2376 Massachusetts Ave\, Cambridge\, MA 02140
 DESCRIPTION:Join us for a ride on the Watertown-Cambridge greenway!\n\nWe'l
  l start at 160 Arsenal St -- possibly the farther west we've ever started 
  -- and take the trail up to Tilde for a well deserved treat.\n\nRSVP: http
- s://partiful.com/e/WX2ptgXyA7IVWtsroVa8
-URL:https://partiful.com/e/WX2ptgXyA7IVWtsroVa8
+ s://partiful.com/e/WX2ptgXyA7IVWtsroVa8?source=ical
+URL:https://partiful.com/e/WX2ptgXyA7IVWtsroVa8?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:41HT3tux8LzVeVSN6tQx
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260620T100000
 SUMMARY:Linger @ Linger
 LOCATION:Linger\, 525 Western Ave\, Brighton\, MA 02135
 DESCRIPTION:Starting south of the river at Roxbury Crossing\, join us on ou
  r way up to Linger at the Speedway in Brighton.\n\nRSVP: https://partiful.
- com/e/41HT3tux8LzVeVSN6tQx
-URL:https://partiful.com/e/41HT3tux8LzVeVSN6tQx
+ com/e/41HT3tux8LzVeVSN6tQx?source=ical
+URL:https://partiful.com/e/41HT3tux8LzVeVSN6tQx?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:u9DPNOffyehLiS8oh2U6
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260627T110000
 SUMMARY:Get those Beans
 LOCATION:Farmer's Horse Coffee\, 374 Massachusetts Ave\, Boston\, MA 02115
 DESCRIPTION:Did someone say exquisite Ethiopian coffee and the Somerville C
  ommunity path??\n\nJoin us for a ride down from Chestnut & Poplar near the
   East Somerville T-stop to Farmer's Horse Coffee on Mass Ave.\n\nRSVP: htt
- ps://partiful.com/e/u9DPNOffyehLiS8oh2U6
-URL:https://partiful.com/e/u9DPNOffyehLiS8oh2U6
+ ps://partiful.com/e/u9DPNOffyehLiS8oh2U6?source=ical
+URL:https://partiful.com/e/u9DPNOffyehLiS8oh2U6?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:BrezyQ7GtxVtvVh8fI6z
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260705T100000
 SUMMARY:Powder House to Intelligentsia
 LOCATION:Intelligentsia Coffee\, 810 Mount Auburn St\, Watertown\, MA 02472
 DESCRIPTION:Drinking coffee and riding bikes are at least 2 of the 13!\n\nJ
  oin us for a ride from Powder House Sq to Intelligentsia in Watertown.\n\n
- RSVP: https://partiful.com/e/BrezyQ7GtxVtvVh8fI6z
-URL:https://partiful.com/e/BrezyQ7GtxVtvVh8fI6z
+ RSVP: https://partiful.com/e/BrezyQ7GtxVtvVh8fI6z?source=ical
+URL:https://partiful.com/e/BrezyQ7GtxVtvVh8fI6z?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:TgXq84jCwOvqk8a48vRi
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260711T100000
 SUMMARY:Jimmy's Cafe Pop-Up
 LOCATION:Jimmy's Cafe\, 65 Concord Ave\, Somerville\, MA 02143
 DESCRIPTION:Join us in celebrating Philippines Independence day with a love
  ly ride from Herter Park in Lower Allston to a cafe pop-up on Concord Ave 
- in Somerville.\n\nRSVP: https://partiful.com/e/TgXq84jCwOvqk8a48vRi
-URL:https://partiful.com/e/TgXq84jCwOvqk8a48vRi
+ in Somerville.\n\nRSVP: https://partiful.com/e/TgXq84jCwOvqk8a48vRi?source
+ =ical
+URL:https://partiful.com/e/TgXq84jCwOvqk8a48vRi?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:jMgeLqj1GA8iuK0RreyM
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260711T100000
 DTEND;TZID=America/New_York:20260711T160000
 SUMMARY:Jimmy’s Summer Café: Celebrate Philippines Independence
@@ -337,12 +339,12 @@ DESCRIPTION:You probably guessed it by now...\n\nKuya Jimmy travels to the
  ing treats🤭\n\nThank you so so so much Kuya Eric for all of the menu in
  spo\, knowledge\, videography\, tastings\, and sincerity☀️\n\nSoooo I 
  guess we’ll see you there\, suki?\n\nRSVP: https://partiful.com/e/jMgeLq
- j1GA8iuK0RreyM
-URL:https://partiful.com/e/jMgeLqj1GA8iuK0RreyM
+ j1GA8iuK0RreyM?source=ical
+URL:https://partiful.com/e/jMgeLqj1GA8iuK0RreyM?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:s2lJdOo6KMunhzbGZrks
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260711T120000
 SUMMARY:Ship Watchers Ride
 LOCATION:Deer Island\, Winthrop\, MA 02152
@@ -350,35 +352,35 @@ DESCRIPTION:Celebrate the Tall Ships (tm) coming to Boston with a watch par
  ty! We'll bike out to Deer Island and watch them as they travel in and hea
  d to their ports in the city.\n\nhttps://www.mwra.com/node/8641\nhttps://w
  ww.sailboston.com/events/\n\nRSVP: https://partiful.com/e/s2lJdOo6KMunhzbG
- Zrks
-URL:https://partiful.com/e/s2lJdOo6KMunhzbGZrks
+ Zrks?source=ical
+URL:https://partiful.com/e/s2lJdOo6KMunhzbGZrks?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:2NSzpDRgLBavKeIGxUTS
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260712T120000
 SUMMARY:Dawgs Out Ride
 LOCATION:Park-9 Dog Bar\, 48 Waters Ave\, Everett\, MA 02149
 DESCRIPTION:Park-9 Dog bar is a queer\, woman owned bar in Everett that all
  ows dogs and has a dog park!\n\nJoin us as we ride up there starting from 
- Union Sq.\n\nRSVP: https://partiful.com/e/2NSzpDRgLBavKeIGxUTS
-URL:https://partiful.com/e/2NSzpDRgLBavKeIGxUTS
+ Union Sq.\n\nRSVP: https://partiful.com/e/2NSzpDRgLBavKeIGxUTS?source=ical
+URL:https://partiful.com/e/2NSzpDRgLBavKeIGxUTS?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:KGy03ng81XHqKVJinp3s
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260719T100000
 SUMMARY:Better Buffers & Bagels
 LOCATION:Better Bagels\, 211 Congress St\, Boston\, MA 02110
 DESCRIPTION:Come check out the new bike lane protections on Congress St in 
  Boston!\n\nWe'll start from Jackson Sq in JP and make our way up to downto
  wn Boston for some bagels on Congress St.\n\nRSVP: https://partiful.com/e/
- KGy03ng81XHqKVJinp3s
-URL:https://partiful.com/e/KGy03ng81XHqKVJinp3s
+ KGy03ng81XHqKVJinp3s?source=ical
+URL:https://partiful.com/e/KGy03ng81XHqKVJinp3s?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:Z50H1Zr8gbbyZtSyH75e
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260725T140000
 SUMMARY:Boston Cafe Bikers Ice Cream Crawl
 LOCATION:Momma's at The Charles River Speedway\, 525 Western Ave\, Brighton
@@ -387,90 +389,94 @@ DESCRIPTION:Come hungry! We'll start at the original JP Licks and make our
  way up to Gracie's in Union Square before stopping at Honeycomb on Mass Av
  e. and ending at the Speedway in Brighton from a Maple Creemee.\n\nUPDATE:
   Moved to Saturday July 25th\n\nRSVP: https://partiful.com/e/Z50H1Zr8gbbyZ
- tSyH75e
-URL:https://partiful.com/e/Z50H1Zr8gbbyZtSyH75e
+ tSyH75e?source=ical
+URL:https://partiful.com/e/Z50H1Zr8gbbyZtSyH75e?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:exCp8fNan5xy41ZZdHLn
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260726T110000
 SUMMARY:Riverbend Picnic
 LOCATION:Riverbend Park\, 1001 Memorial Dr\, Cambridge\, MA 02138
 DESCRIPTION:Spend some time in the park with us! We'll start in North Point
   Park and make our way over to Riverbend Park for a group picnic. Bring so
- mething to share!\n\nRSVP: https://partiful.com/e/exCp8fNan5xy41ZZdHLn
-URL:https://partiful.com/e/exCp8fNan5xy41ZZdHLn
+ mething to share!\n\nRSVP: https://partiful.com/e/exCp8fNan5xy41ZZdHLn?sou
+ rce=ical
+URL:https://partiful.com/e/exCp8fNan5xy41ZZdHLn?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:6MBKxp6PQGamcBZsOi2r
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260808T100000
 SUMMARY:Salt Bread and Coffee pop-up
 LOCATION:Newbery Street Coffee Roasters\, 14 Harvard St\, Brookline\, MA
 DESCRIPTION:Ride with us from the lovely Boston Common to Newbery St. Coffe
  e pop up cafe in Brookline Village. Travel through Fenway and the riverway
-  on this route.\n\nRSVP: https://partiful.com/e/6MBKxp6PQGamcBZsOi2r
-URL:https://partiful.com/e/6MBKxp6PQGamcBZsOi2r
+  on this route.\n\nRSVP: https://partiful.com/e/6MBKxp6PQGamcBZsOi2r?sourc
+ e=ical
+URL:https://partiful.com/e/6MBKxp6PQGamcBZsOi2r?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:n00YHY91JAawRoNKJhb9
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260809T120000
 SUMMARY:Pedal to Pepita
 LOCATION:Pepita Coffee\, 284 Broadway\, Cambridge\, MA
 DESCRIPTION:Start in the South End and soar over the Charles into Cambridge
  \, ending at Pepita Coffee on Broadway.\n\nHow else are you spending your 
- Sunday?\n\nRSVP: https://partiful.com/e/n00YHY91JAawRoNKJhb9
-URL:https://partiful.com/e/n00YHY91JAawRoNKJhb9
+ Sunday?\n\nRSVP: https://partiful.com/e/n00YHY91JAawRoNKJhb9?source=ical
+URL:https://partiful.com/e/n00YHY91JAawRoNKJhb9?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:gRzH7L3EoMRl3q8pl7OS
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260815T100000
 SUMMARY:The journey is really the best part
 LOCATION:KoKo Coffee\, 226 Causeway St\, Boston\, MA
 DESCRIPTION:Yippee! Another Saturday\, another ride. This time from Lower A
  llston over to Koko coffee.\n\nRSVP: https://partiful.com/e/gRzH7L3EoMRl3q
- 8pl7OS
-URL:https://partiful.com/e/gRzH7L3EoMRl3q8pl7OS
+ 8pl7OS?source=ical
+URL:https://partiful.com/e/gRzH7L3EoMRl3q8pl7OS?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:a0gbEpda9D8KPbQfY275
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260816T110000
 SUMMARY:Let’s go to Localito
 LOCATION:Localito Cafe\, 30 Riverside Ave\, Medford\, MA
 DESCRIPTION:Come out and explore your city… or another city right next do
  or!\n\nThis gorgeous little ride will take us from Charlestown up to Local
- ito Cafe in Medford.\n\nRSVP: https://partiful.com/e/a0gbEpda9D8KPbQfY275
-URL:https://partiful.com/e/a0gbEpda9D8KPbQfY275
+ ito Cafe in Medford.\n\nRSVP: https://partiful.com/e/a0gbEpda9D8KPbQfY275?
+ source=ical
+URL:https://partiful.com/e/a0gbEpda9D8KPbQfY275?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:5I2Zwclcs30LUlbOjjeb
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260823T110000
 SUMMARY:O’Some Sunday
 LOCATION:O'some Cafe\, 100 Main St\, Watertown\, MA
 DESCRIPTION:Watertown? How about we call it coffee town just for today? 
  🤫 This jaunt will start in Brookline and end at O’Some Cafe in Watert
- own.\n\nH.A.G.S.\n\nRSVP: https://partiful.com/e/5I2Zwclcs30LUlbOjjeb
-URL:https://partiful.com/e/5I2Zwclcs30LUlbOjjeb
+ own.\n\nH.A.G.S.\n\nRSVP: https://partiful.com/e/5I2Zwclcs30LUlbOjjeb?sour
+ ce=ical
+URL:https://partiful.com/e/5I2Zwclcs30LUlbOjjeb?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:0kgziJu0xvnL3SBCeuU7
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260829T110000
 SUMMARY:Meet Cute @ Meet Point
 LOCATION:Meet Point Patisserie Brookline\, 3 Kendall St\, Brookline\, MA
 DESCRIPTION:Let’s meet for a ride westward from Downtown Crossing to Meet
   Point Patisserie in Brookline. Mmmmmmm pastry!\n\nSavor the moment to bik
  e with your neighbors in the sun as the last ride of August.\n\nRSVP: http
- s://partiful.com/e/0kgziJu0xvnL3SBCeuU7
-URL:https://partiful.com/e/0kgziJu0xvnL3SBCeuU7
+ s://partiful.com/e/0kgziJu0xvnL3SBCeuU7?source=ical
+URL:https://partiful.com/e/0kgziJu0xvnL3SBCeuU7?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:Rm4Lv7N60seCePrNfg79
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260907T100000
 SUMMARY:Boston Cafe Bikers 1 year anniversary
 LOCATION:Yafa Bakery & Café\, 594 Somerville Ave\, Somerville\, MA 02143
@@ -479,12 +485,12 @@ DESCRIPTION:It’s been 1 YEAR since Boston Cafe Bikers hosted our first ri
   to Yafa Bakery in Somerville.\nCome celebrate a year of city biking\, mak
  ing friends\, exploring cafés and building the cycling culture we deserve
   in the Boston area.\nBring a friend that hasn’t been on the rides yet 
- 🫡\n\nRSVP: https://partiful.com/e/Rm4Lv7N60seCePrNfg79
-URL:https://partiful.com/e/Rm4Lv7N60seCePrNfg79
+ 🫡\n\nRSVP: https://partiful.com/e/Rm4Lv7N60seCePrNfg79?source=ical
+URL:https://partiful.com/e/Rm4Lv7N60seCePrNfg79?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:vv38L3uTZhc7m7zo21PL
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260912T110000
 SUMMARY:Urban Agricultural Fair Ride
 LOCATION:Roxbury Heritage State Park\, 183 Roxbury St\, Boston\, MA 02119
@@ -492,24 +498,26 @@ DESCRIPTION:Boston Café bikers is hosting a ride to the Urban Agricultural
   and Climate Fair hosted by Boston Community Gardens and The Trustees! Mee
  t us at either meeting point in Allston or Central Square at 11 AM and rid
  e with us to the event!! I hear there’ll be free food and a harvest comp
- etition???\n\nRSVP: https://partiful.com/e/vv38L3uTZhc7m7zo21PL
-URL:https://partiful.com/e/vv38L3uTZhc7m7zo21PL
+ etition???\n\nRSVP: https://partiful.com/e/vv38L3uTZhc7m7zo21PL?source=ica
+ l
+URL:https://partiful.com/e/vv38L3uTZhc7m7zo21PL?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:Pk8PEGpxf96QnRTFX5q4
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260913T110000
 SUMMARY:Cuckoo for Kicco Coffee
 LOCATION:Kicco Italian Coffee\, 1 Nashua St\, Boston\, MA 02114
 DESCRIPTION:Idk about you but I’m Cuckoo for Kicco Coffee 😎\n\nLet’s
   ride from Somerville down the community path to Kicco coffee in North Sta
  tion\, where they’ll be ready with the discount for us if you RSVP￼
- 🥳🥳!!!\n\nRSVP: https://partiful.com/e/Pk8PEGpxf96QnRTFX5q4
-URL:https://partiful.com/e/Pk8PEGpxf96QnRTFX5q4
+ 🥳🥳!!!\n\nRSVP: https://partiful.com/e/Pk8PEGpxf96QnRTFX5q4?source=ic
+ al
+URL:https://partiful.com/e/Pk8PEGpxf96QnRTFX5q4?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:QEVwg0dzu9q53uZmusrF
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260920T110000
 SUMMARY:Broadway Bound
 DESCRIPTION:Sadly we’re not riding to the theatre\, but you will get to s
@@ -517,47 +525,48 @@ DESCRIPTION:Sadly we’re not riding to the theatre\, but you will get to s
  ide with Cambridge Bike Safety and Boston Cyclists Union to showcase the n
  ew bike lanes along Broadway in Cambridge!!!\n\nMeeting point: https://map
  s.app.goo.gl/SHnpKYA1WpN91ArZ9?g_st=ic\n\nRSVP: https://partiful.com/e/QEV
- wg0dzu9q53uZmusrF
-URL:https://partiful.com/e/QEVwg0dzu9q53uZmusrF
+ wg0dzu9q53uZmusrF?source=ical
+URL:https://partiful.com/e/QEVwg0dzu9q53uZmusrF?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:AU6ZZDL8Ao8fgsHlMbYJ
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20260926T110000
 SUMMARY:Dazed at Dudley Cafe
 LOCATION:Dudley Cafe\, 15 Warren St\, Boston\, MA 02119
 DESCRIPTION:If you go too hard on Friday night you’re gonna be dazed when
   you finish the ride to Dudley Cafe with us 🤪 jk you probably won’t c
  uz it’s at 11 am on Saturday and it’s not that long of a ride\n\nRSVP:
-  https://partiful.com/e/AU6ZZDL8Ao8fgsHlMbYJ
-URL:https://partiful.com/e/AU6ZZDL8Ao8fgsHlMbYJ
+  https://partiful.com/e/AU6ZZDL8Ao8fgsHlMbYJ?source=ical
+URL:https://partiful.com/e/AU6ZZDL8Ao8fgsHlMbYJ?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:YOZssqMlLqwhc01wobXQ
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261003T100000
 SUMMARY:Central Square Reno Begone
 LOCATION:Sip Café\, 0 Post Office Square\, Boston\, MA 02110
 DESCRIPTION:Let’s celebrate the reopening of Carl Barron Plaza by filling
   it up! Starting in Central Square\, we’ll ride just over 3 miles into B
  oston together\, ending at Sip Cafe in Post Office Square. Be there or be 
- square.\n\nRSVP: https://partiful.com/e/YOZssqMlLqwhc01wobXQ
-URL:https://partiful.com/e/YOZssqMlLqwhc01wobXQ
+ square.\n\nRSVP: https://partiful.com/e/YOZssqMlLqwhc01wobXQ?source=ical
+URL:https://partiful.com/e/YOZssqMlLqwhc01wobXQ?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:poFyel6OxdjVYRVI0XDV
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261011T100000
 SUMMARY:Cycling Gives You a Cool Butt
 LOCATION:The Buttery\, 314 Shawmut Ave\, Boston\, MA 02118
 DESCRIPTION:More coffee = more cycling. More cycling = better butt. Ride wi
  th us from Coolidge Corner in Brookline just over 3 miles over to the Butt
- ery in South End.\n\nRSVP: https://partiful.com/e/poFyel6OxdjVYRVI0XDV
-URL:https://partiful.com/e/poFyel6OxdjVYRVI0XDV
+ ery in South End.\n\nRSVP: https://partiful.com/e/poFyel6OxdjVYRVI0XDV?sou
+ rce=ical
+URL:https://partiful.com/e/poFyel6OxdjVYRVI0XDV?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:ri89Sal9MmXzZygzhcNZ
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261018T110000
 SUMMARY:Cummins Hwy Ride
 LOCATION:Flat Black Coffee\, 1170 Washington St\, Dorchester Center\, MA 02
@@ -565,12 +574,12 @@ LOCATION:Flat Black Coffee\, 1170 Washington St\, Dorchester Center\, MA 02
 DESCRIPTION:These lanes are gorgeous yall\, let’s put them to the test an
  d ride from Forest Hills station in JP down to Flat Black Coffee in Dorche
  ster. Come with us and build out your map of your city.\n\nRSVP: https://p
- artiful.com/e/ri89Sal9MmXzZygzhcNZ
-URL:https://partiful.com/e/ri89Sal9MmXzZygzhcNZ
+ artiful.com/e/ri89Sal9MmXzZygzhcNZ?source=ical
+URL:https://partiful.com/e/ri89Sal9MmXzZygzhcNZ?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:AU2LwcPciWNGRQu9v0k2
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261021T180000
 SUMMARY:Streetwise Talk @ Aeronaut
 LOCATION:Aeronaut\, 14 Tyler St\, Somerville\, MA
@@ -578,12 +587,12 @@ DESCRIPTION:Streetwise is monthly speaker series focused on sharing wisdom
  along the path to complete streets. Third Wednesday of every month\, 6:30 
  to 7:30 PM\, live at Aeronaut Brewery. This talk will be shared by Boston 
  Cafe Biker’s very own Aman Shankardass and Chris Armstrong!\n\nRSVP: htt
- ps://partiful.com/e/AU2LwcPciWNGRQu9v0k2
-URL:https://partiful.com/e/AU2LwcPciWNGRQu9v0k2
+ ps://partiful.com/e/AU2LwcPciWNGRQu9v0k2?source=ical
+URL:https://partiful.com/e/AU2LwcPciWNGRQu9v0k2?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:kJ7dHkHGj3ZXSU8IfUHD
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261024T100000
 SUMMARY:Tour de Streets
 LOCATION:Livable Streets Alliance\, 100 Sidney St\, Cambridge\, MA
@@ -598,24 +607,25 @@ DESCRIPTION:Join us for Tour de Streets!\nTour de Streets is an annual fund
  et\, Cambridge 02139 (near Central Square).\n\nThis is a great opportunity
   to connect with partners and friends as we celebrate LivableStreets’ ac
  complishments and ensure we have the resources to fund our work in the com
- ing years.\n\nRSVP: https://partiful.com/e/kJ7dHkHGj3ZXSU8IfUHD
-URL:https://partiful.com/e/kJ7dHkHGj3ZXSU8IfUHD
+ ing years.\n\nRSVP: https://partiful.com/e/kJ7dHkHGj3ZXSU8IfUHD?source=ica
+ l
+URL:https://partiful.com/e/kJ7dHkHGj3ZXSU8IfUHD?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:2lujnt4TCoLinzEYBvVC
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261031T110000
 SUMMARY:What’s Scarier Than Mass Ave?
 LOCATION:Central Square\, Cambridge\, MA
 DESCRIPTION:Take your Halloween costume for a test ride from central square
   down to Bahn Mi Ba Le & Bakery in Dorchester. Let’s give these cars a f
  right and show up in numbers!\n\nCOSTUMES AND LIGHTS ENCOURAGED\n\nRSVP: h
- ttps://partiful.com/e/2lujnt4TCoLinzEYBvVC
-URL:https://partiful.com/e/2lujnt4TCoLinzEYBvVC
+ ttps://partiful.com/e/2lujnt4TCoLinzEYBvVC?source=ical
+URL:https://partiful.com/e/2lujnt4TCoLinzEYBvVC?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:87gRkZeeUFnAuxCf19ko
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261107T100000
 SUMMARY:Fueled by Mini Croissants
 LOCATION:Michette on Webster\, 305 Webster Ave\, Cambridge\, MA
@@ -623,87 +633,88 @@ DESCRIPTION:Starting near Coolidge Corner and swinging up and over to Union
   Square\, we’ll get over to Michette to welcome their second location to
   Somerville! All Cafe Bikers will get some special treats and 10% off your
   order for riding with us! 🥐🥐🥐\n\nRSVP: https://partiful.com/e/87
- gRkZeeUFnAuxCf19ko
-URL:https://partiful.com/e/87gRkZeeUFnAuxCf19ko
+ gRkZeeUFnAuxCf19ko?source=ical
+URL:https://partiful.com/e/87gRkZeeUFnAuxCf19ko?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:1YzKpbUsKjvTWL0LhMtx
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261114T101500
 SUMMARY:Elm-Beacon Connector
 LOCATION:Cafe Rustica\, 356 Beacon St\, Somerville\, MA
 DESCRIPTION:Joined with Cambridge Bike Safety on another thank-you ride\, w
  e’ll start in Teele Square at Lou Ann David Park and ride to Beacon St. 
  via the new Elm Street bike lanes! Ending at Cafe Rustica.\n\nRSVP: https:
- //partiful.com/e/1YzKpbUsKjvTWL0LhMtx
-URL:https://partiful.com/e/1YzKpbUsKjvTWL0LhMtx
+ //partiful.com/e/1YzKpbUsKjvTWL0LhMtx?source=ical
+URL:https://partiful.com/e/1YzKpbUsKjvTWL0LhMtx?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:IboWQuNbHt9ZeKFBKcJl
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261115T100000
 SUMMARY:This little figgy rode all the way to Somerville
 LOCATION:Arsenal Yards\, Watertown\, 130 Arsenal St\, Watertown\, MA
 DESCRIPTION:Come check out the beautiful Watertown-Cambridge Greenway and m
  eet new friends on this ride to 3 Little Figs in Somerville!\n\nRSVP: http
- s://partiful.com/e/IboWQuNbHt9ZeKFBKcJl
-URL:https://partiful.com/e/IboWQuNbHt9ZeKFBKcJl
+ s://partiful.com/e/IboWQuNbHt9ZeKFBKcJl?source=ical
+URL:https://partiful.com/e/IboWQuNbHt9ZeKFBKcJl?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:S8mvZKn72jgFCGbGtvol
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261121T100000
 SUMMARY:Butternut Bake House Ride
 LOCATION:Union Square\, Somerville\, MA
 DESCRIPTION:ButterNOT miss this ride to Butternut Bake House in Arlington! 
  The sun is setting earlier but there's still plenty of time for biking to 
- cafes!\n\nRSVP: https://partiful.com/e/S8mvZKn72jgFCGbGtvol
-URL:https://partiful.com/e/S8mvZKn72jgFCGbGtvol
+ cafes!\n\nRSVP: https://partiful.com/e/S8mvZKn72jgFCGbGtvol?source=ical
+URL:https://partiful.com/e/S8mvZKn72jgFCGbGtvol?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:dewW2oqtzVSTzNxUkOV4
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261122T100000
 SUMMARY:Thankful for Coffee
 LOCATION:Ruggles Station\, Boston\, MA
 DESCRIPTION:Get your gratitude attitude going and be thankful for bikes\, n
  ew friends\, and coffee on this pre-Thanksgiving ride to Ogawa on Milk St!
- \n\nRSVP: https://partiful.com/e/dewW2oqtzVSTzNxUkOV4
-URL:https://partiful.com/e/dewW2oqtzVSTzNxUkOV4
+ \n\nRSVP: https://partiful.com/e/dewW2oqtzVSTzNxUkOV4?source=ical
+URL:https://partiful.com/e/dewW2oqtzVSTzNxUkOV4?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:glsMhcGCWNton1GhrKrb
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261129T110000
 SUMMARY:Battery Wharf = Amalfi Coast
 LOCATION:Pleasure Bay Beach\, 2010 William J Day Blvd\, Boston\, MA
 DESCRIPTION:Ciao bella!! We're going to Cafe Amalfi! You'll think you've be
  en transported to the coast of Italy as you cruise along Boston's waterfro
- nt.\n\nRSVP: https://partiful.com/e/glsMhcGCWNton1GhrKrb
-URL:https://partiful.com/e/glsMhcGCWNton1GhrKrb
+ nt.\n\nRSVP: https://partiful.com/e/glsMhcGCWNton1GhrKrb?source=ical
+URL:https://partiful.com/e/glsMhcGCWNton1GhrKrb?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:1QhzITp9VBTrk71n9GR1
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261205T100000
 SUMMARY:Bar\, Bar\, Barismo!
 DESCRIPTION:Enjoy a nice cup of hot chocolate on Broadway this Saturday as 
  we ride up from the North End. Plus get 20% off if you ride with us!\n\nRS
- VP: https://partiful.com/e/1QhzITp9VBTrk71n9GR1
-URL:https://partiful.com/e/1QhzITp9VBTrk71n9GR1
+ VP: https://partiful.com/e/1QhzITp9VBTrk71n9GR1?source=ical
+URL:https://partiful.com/e/1QhzITp9VBTrk71n9GR1?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:XnedQSuaQ9O5QUB8sOAn
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261206T100000
 SUMMARY:Magic of Jadu
 DESCRIPTION:Join us for some magic in JP as we make our way south from Time
- Out Market.\n\nRSVP: https://partiful.com/e/XnedQSuaQ9O5QUB8sOAn
-URL:https://partiful.com/e/XnedQSuaQ9O5QUB8sOAn
+ Out Market.\n\nRSVP: https://partiful.com/e/XnedQSuaQ9O5QUB8sOAn?source=ic
+ al
+URL:https://partiful.com/e/XnedQSuaQ9O5QUB8sOAn?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:jvbtERASj4BnFrVC6u7b
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261212T100000
 SUMMARY:Hot Chocolate Crawl
 DESCRIPTION:Warm yourself up with a few cups of Hot Chocolate!\nWe’ll mee
@@ -711,94 +722,94 @@ DESCRIPTION:Warm yourself up with a few cups of Hot Chocolate!\nWe’ll mee
  Burdick (Harvard)  before ending together at Cafe Beatrice.\n\nFor those b
  lue biking\, a ride leader will go over to the Park St dock before the rid
  e so you may get your chosen stead.\n\nRSVP: https://partiful.com/e/jvbtER
- ASj4BnFrVC6u7b
-URL:https://partiful.com/e/jvbtERASj4BnFrVC6u7b
+ ASj4BnFrVC6u7b?source=ical
+URL:https://partiful.com/e/jvbtERASj4BnFrVC6u7b?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:SG7eWCqT6ePJt0ErFKTW
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261219T100000
 SUMMARY:Bag-a-le
 DESCRIPTION:A new bagel location and a new neighborway??  Join us from Asse
  mbly to Kupel's new location in Somerville on Elm St\, right next to Somer
  ville's new neighborway on Mossland\, passing through some other new infra
  structure along the way.\n\nRSVP: https://partiful.com/e/SG7eWCqT6ePJt0ErF
- KTW
-URL:https://partiful.com/e/SG7eWCqT6ePJt0ErFKTW
+ KTW?source=ical
+URL:https://partiful.com/e/SG7eWCqT6ePJt0ErFKTW?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:iiuJIEw1XUVI07vmdCbZ
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261220T100000
 SUMMARY:Bike to (LA Burdick)
 DESCRIPTION:Take Comm Ave for the holidays as we make our way from BU to LA
   Burdick in the Harvard!\n\nLOCATION CHANGE! Phin is closed so we’re goi
  ng to LA Burdick in Harvard!\n\nRSVP: https://partiful.com/e/iiuJIEw1XUVI0
- 7vmdCbZ
-URL:https://partiful.com/e/iiuJIEw1XUVI07vmdCbZ
+ 7vmdCbZ?source=ical
+URL:https://partiful.com/e/iiuJIEw1XUVI07vmdCbZ?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:L8MosqgG15RCnXQYa2eI
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20261227T110000
 SUMMARY:Prime time @ Pepita
 LOCATION:Pepita Coffee\, 284 Broadway\, Cambridge\, MA
 DESCRIPTION:Warm up your bones for 2027 on our last ride of the year! We’
  ll start at the Charles River Speedway and end at Pepita Coffee in Cambrid
- ge.\n\nRSVP: https://partiful.com/e/L8MosqgG15RCnXQYa2eI
-URL:https://partiful.com/e/L8MosqgG15RCnXQYa2eI
+ ge.\n\nRSVP: https://partiful.com/e/L8MosqgG15RCnXQYa2eI?source=ical
+URL:https://partiful.com/e/L8MosqgG15RCnXQYa2eI?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:hUv1hjqOsPxTEDMmotEH
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20270103T100000
-SUMMARY:Craving Crunch
+SUMMARY:Craving Croissants @ Collete
 DESCRIPTION:Celebrate the new year with the newly reopened linear path! Sta
- rting in Somerville on the Cmmunity Path we'll head up the Minute Man to R
- oasted Granola Cafe in Arlington via the linear path between Davis and Ale
- wife.\n\nRSVP: https://partiful.com/e/hUv1hjqOsPxTEDMmotEH
-URL:https://partiful.com/e/hUv1hjqOsPxTEDMmotEH
+ rting in Somerville on the Cmmunity Path we'll head up the Minute Man to C
+ ollette Bakery in Arlington via the linear path between Davis and Alewife.
+ \n\nRSVP: https://partiful.com/e/hUv1hjqOsPxTEDMmotEH?source=ical
+URL:https://partiful.com/e/hUv1hjqOsPxTEDMmotEH?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:NS1NEI25v1cvfg47IIBd
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20270109T100000
 SUMMARY:Buzz Buzz Buzz
 DESCRIPTION:Buzz your way over to Teele Square! We'll start across from the
   Cambridge Common and make our way up to the Buzzin Bean.\n\nRSVP: https:/
- /partiful.com/e/NS1NEI25v1cvfg47IIBd
-URL:https://partiful.com/e/NS1NEI25v1cvfg47IIBd
+ /partiful.com/e/NS1NEI25v1cvfg47IIBd?source=ical
+URL:https://partiful.com/e/NS1NEI25v1cvfg47IIBd?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:IvaQse47lu5Tavi2noJ1
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20270116T110000
 SUMMARY:Solid Ground Cafe
 DESCRIPTION:Get yourself on your feet as you join us on the way to Solid Gr
  ound Cafe in Mission Hill. We'll start near Charles/MGH and head down to f
  or some coffee and treats!\n\nRSVP: https://partiful.com/e/IvaQse47lu5Tavi
- 2noJ1
-URL:https://partiful.com/e/IvaQse47lu5Tavi2noJ1
+ 2noJ1?source=ical
+URL:https://partiful.com/e/IvaQse47lu5Tavi2noJ1?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:tWmDccg1hxXWq2HwX0tA
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20270124T110000
 SUMMARY:Back in Brighton!
 DESCRIPTION:Join us for a ride along the riverway as we make our way from J
  P to Brighton. Get your coffee mug ready!\n\nRSVP: https://partiful.com/e/
- tWmDccg1hxXWq2HwX0tA
-URL:https://partiful.com/e/tWmDccg1hxXWq2HwX0tA
+ tWmDccg1hxXWq2HwX0tA?source=ical
+URL:https://partiful.com/e/tWmDccg1hxXWq2HwX0tA?source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:VmnmYX8iS6KF1S3fy17M
-DTSTAMP:20261227T215124Z
+DTSTAMP:20261229T012735Z
 DTSTART;TZID=America/New_York:20270131T100000
 SUMMARY:Sweeter than Sugar (Bowl)
 DESCRIPTION:Make your weekend a little sweeter with a trip to Sugar Bowl in
   Dorchester! We'll start outside the Public Garden and the Ducklings statu
  e before winding our way down Dot Ave.\n\nRSVP: https://partiful.com/e/Vmn
- mYX8iS6KF1S3fy17M
-URL:https://partiful.com/e/VmnmYX8iS6KF1S3fy17M
+ mYX8iS6KF1S3fy17M?source=ical
+URL:https://partiful.com/e/VmnmYX8iS6KF1S3fy17M?source=ical
 END:VEVENT
 END:VCALENDAR
